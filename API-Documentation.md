@@ -4,7 +4,7 @@
 ## Create a post
 
 ### URL
-`/post/create`
+`/admin/post/create`
 Required: `id=[integer]`
 
 ### Method
@@ -14,20 +14,20 @@ Required: `id=[integer]`
 * **Content:**
 ```
 {
-    "admin_id": 1,
-    "category_id": 1,
-    "title": "here is a title",
-    "content": "here is contents",
-    "thumb_img_path": "/path/to/thumb_img_path",
-    "status": "public",
-    "tag": [
-      {
-        "name": "new-or-old-tag-name"
-      },
-      {
-        "name": "new-or-old-tag-name-2"
-      }
-    ]
+  "admin_id": 1,
+  "category_id": 1,
+  "title": "here is a title",
+  "content": "here is contents",
+  "thumb_img_path": "/path/to/thumb_img_path",
+  "status": "public",
+  "tag": [
+    {
+      "name": "new-or-old-tag-name"
+    },
+    {
+      "name": "new-or-old-tag-name-2"
+    }
+  ]
 }
 ```
 
@@ -44,10 +44,10 @@ Required: `id=[integer]`
 * **Code:** `404 NOT FOUND`
 * **Content:** 
 ```
-  {
-    "message": "NOT FOUND",
-    "errors": []
-  }
+{
+  "message": "NOT FOUND",
+  "errors": []
+}
 ```
 
 ****
@@ -55,7 +55,7 @@ Required: `id=[integer]`
 ## Edit a post
 
 ### URL
-`/post/:id/edit`
+`/admin/post/:id/edit`
 Required: `id=[integer]`
 
 ### Method
@@ -65,20 +65,20 @@ Required: `id=[integer]`
 * **Content:**
 ```
 {
-    "admin_id": 1,
-    "category_id": 1,
-    "title": "here is a title",
-    "content": "here is contents",
-    "thumb_img_path": "/path/to/thumb_img_path",
-    "status": "public",
-    "tag": [
-      {
-        "name": "new-or-old-tag-name"
-      },
-      {
-        "name": "new-or-old-tag-name-2"
-      }
-    ]
+  "admin_id": 1,
+  "category_id": 1,
+  "title": "here is a title",
+  "content": "here is contents",
+  "thumb_img_path": "/path/to/thumb_img_path",
+  "status": "public",
+  "tag": [
+    {
+      "name": "new-or-old-tag-name"
+    },
+    {
+      "name": "new-or-old-tag-name-2"
+    }
+  ]
 }
 ```
 
@@ -95,10 +95,10 @@ Required: `id=[integer]`
 * **Code:** `404 NOT FOUND`
 * **Content:** 
 ```
-  {
-    "message": "NOT FOUND",
-    "errors": []
-  }
+{
+  "message": "NOT FOUND",
+  "errors": []
+}
 ```
 
 ****
@@ -106,7 +106,7 @@ Required: `id=[integer]`
 ## Update publication status of post
 
 ### URL
-`/post/:id/status`
+`/admin/post/:id/status`
 Required: `id=[integer]`
 
 ### Method
@@ -133,10 +133,10 @@ Required: `id=[integer]`
 * **Code:** `404 NOT FOUND`
 * **Content:** 
 ```
-  {
-    "message": "NOT FOUND",
-    "errors": []
-  }
+{
+  "message": "NOT FOUND",
+  "errors": []
+}
 ```
 
 ****
@@ -144,7 +144,7 @@ Required: `id=[integer]`
 ## Delete a post
 
 ### URL
-`/post/:id`
+`/admin/post/:id`
 Required: `id=[integer]`
 
 ### Method
@@ -152,7 +152,6 @@ Required: `id=[integer]`
   
 ### Success Response
 * **Code:** `200`
-* **Content:** 
 * **Content:** 
 ```
 {}
@@ -162,15 +161,15 @@ Required: `id=[integer]`
 * **Code:** `404 NOT FOUND`
 * **Content:** 
 ```
-  {
-    "message": "NOT FOUND",
-    "errors": []
-  }
+{
+  "message": "NOT FOUND",
+  "errors": []
+}
 ```
 
 ****
 
-## Show Posts
+## Show posts
 
 ### URL
 `/posts`
@@ -257,7 +256,7 @@ Required: `id=[integer]`
 
 ****
 
-## Show a Single Post
+## Show a single post
 
 ### URL
 `/post/:id`
@@ -308,9 +307,261 @@ Required: `id=[integer]`
 * **Code:** `404 NOT FOUND`
 * **Content:** 
 ```
+{
+  "message": "NOT FOUND",
+  "errors": []
+}
+```
+
+# Category
+## Create a category
+
+### URL
+`/admin/category/create`
+Required: `id=[integer]`
+
+### Method
+`GET`
+
+### Request
+* **Content:**
+```
+{
+  "name": "new-categorys"
+}
+```
+
+### Success Response
+* **Code:** `200`
+* **Content:** 
+```
+{
+  "id": 1
+}
+```
+
+### Error Response
+* **Code:** `404 NOT FOUND`
+* **Content:** 
+```
+{
+  "message": "NOT FOUND",
+  "errors": []
+}
+```
+
+****
+
+## Edit a category
+
+### URL
+`/admin/category/:id/edit`
+Required: `id=[integer]`
+
+### Method
+`GET`
+  
+### Request
+* **Content:**
+```
+{
+  "name": "new-categorys"
+}
+```
+
+### Success Response
+* **Code:** `200`
+* **Content:** 
+```
+{
+  "id": 1
+}
+```
+
+### Error Response
+* **Code:** `404 NOT FOUND`
+* **Content:** 
+```
+{
+  "message": "NOT FOUND",
+  "errors": []
+}
+```
+
+****
+
+## Delete a category
+
+### URL
+`/admin/category/:id`
+Required: `id=[integer]`
+
+### Method
+`DELETE`
+  
+### Success Response
+* **Code:** `200`
+* **Content:** 
+```
+{}
+```
+
+### Error Response
+* **Code:** `404 NOT FOUND`
+* **Content:** 
+```
+{
+  "message": "NOT FOUND",
+  "errors": []
+}
+```
+
+****
+
+## Show categories
+
+### URL
+`/categories`
+
+### Method
+`GET`
+  
+### Success Response
+* **Code:** `200`
+* **Content:** 
+```
+[
+  {
+    "id": 1,
+    "name": "Uncategorized",
+    "created_at": "2017-02-19 04:00:28",
+    "updated_at": null,
+    "deleted_at": null
+  },
+  {
+    "id": 2,
+    "name": "category-2",
+    "created_at": "2017-02-19 04:00:28",
+    "updated_at": null,
+    "deleted_at": null
+  }
+]
+```
+
+### Error Response
+* **Code:** `404 NOT FOUND`
+* **Content:** 
+```
   {
     "message": "NOT FOUND",
     "errors": []
   }
 ```
 
+****
+
+## Edit a tag
+
+### URL
+`/admin/tag/:id/edit`
+Required: `id=[integer]`
+
+### Method
+`GET`
+  
+### Request
+* **Content:**
+```
+{
+  "name": "new-tag"
+}
+```
+
+### Success Response
+* **Code:** `200`
+* **Content:** 
+```
+{
+  "id": 1
+}
+```
+
+### Error Response
+* **Code:** `404 NOT FOUND`
+* **Content:** 
+```
+{
+  "message": "NOT FOUND",
+  "errors": []
+}
+```
+
+****
+
+## Delete a tag
+
+### URL
+`/admin/category/:id`
+Required: `id=[integer]`
+
+### Method
+`DELETE`
+  
+### Success Response
+* **Code:** `200`
+* **Content:** 
+```
+{}
+```
+
+### Error Response
+* **Code:** `404 NOT FOUND`
+* **Content:** 
+```
+{
+  "message": "NOT FOUND",
+  "errors": []
+}
+```
+
+****
+
+## Show tag
+
+### URL
+`/tags`
+
+### Method
+`GET`
+  
+### Success Response
+* **Code:** `200`
+* **Content:** 
+```
+[
+  {
+    "id": 1,
+    "name": "tag-1",
+    "created_at": "2017-02-19 04:00:28",
+    "updated_at": null,
+    "deleted_at": null
+  },
+  {
+    "id": 2,
+    "name": "tag-2",
+    "created_at": "2017-02-19 04:00:28",
+    "updated_at": null,
+    "deleted_at": null
+  }
+]
+```
+
+### Error Response
+* **Code:** `404 NOT FOUND`
+* **Content:** 
+```
+  {
+    "message": "NOT FOUND",
+    "errors": []
+  }
+```
