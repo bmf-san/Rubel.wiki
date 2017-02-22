@@ -185,6 +185,7 @@
 ```
 [
   {
+    "id": 1,
     "admin":{
       "id": 1,
       "name": "bmf",
@@ -211,9 +212,11 @@
         "updated_at": null,
         "deleted_at": null
       }
-    ]
+    ],
+    "publication_date": "2017-02-19 02:41:30"
   },
   {
+    "id": 1,
     "admin":{
       "id": 1,
       "name": "bmf",
@@ -240,7 +243,8 @@
         "updated_at": null,
         "deleted_at": null
       }
-    ]
+    ],
+    "publication_date": "2017-02-19 02:41:30"
   }
 ]
 ```
@@ -270,6 +274,7 @@
 + **Content:** 
 ```
 {
+  "id": 1,
   "admin":{
     "id": 1,
     "name": "bmf"
@@ -300,7 +305,8 @@
       "updated_at": null,
       "deleted_at": null
     }
-  ]
+  ],
+  "publication_date": "2017-02-19 02:41:30"
 }
 ```
 
