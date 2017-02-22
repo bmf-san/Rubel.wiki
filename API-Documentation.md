@@ -4,14 +4,14 @@
 ## Create a post
 
 ### URL
-`/admin/post/create`
-Required: `id=[integer]`
++ `/admin/post/create` 
++ Required: `id=[integer]`
 
 ### Method
 `GET`
 
 ### Request
-* **Content:**
++ **Content:**
 ```
 {
   "admin_id": 1,
@@ -32,8 +32,8 @@ Required: `id=[integer]`
 ```
 
 ### Success Response
-* **Code:** `200`
-* **Content:** 
++ **Code:** `200`
++ **Content:** 
 ```
 {
   "id": 1
@@ -41,8 +41,8 @@ Required: `id=[integer]`
 ```
 
 ### Error Response
-* **Code:** `404 NOT FOUND`
-* **Content:** 
++ **Code:** `404 NOT FOUND`
++ **Content:** 
 ```
 {
   "message": "NOT FOUND",
@@ -55,14 +55,14 @@ Required: `id=[integer]`
 ## Edit a post
 
 ### URL
-`/admin/post/:id/edit`
-Required: `id=[integer]`
++ `/admin/post/:id/edit`
++ Required: `id=[integer]`
 
 ### Method
 `GET`
   
 ### Request
-* **Content:**
++ **Content:**
 ```
 {
   "admin_id": 1,
@@ -83,8 +83,8 @@ Required: `id=[integer]`
 ```
 
 ### Success Response
-* **Code:** `200`
-* **Content:** 
++ **Code:** `200`
++ **Content:** 
 ```
 {
   "id": 1
@@ -92,8 +92,8 @@ Required: `id=[integer]`
 ```
 
 ### Error Response
-* **Code:** `404 NOT FOUND`
-* **Content:** 
++ **Code:** `404 NOT FOUND`
++ **Content:** 
 ```
 {
   "message": "NOT FOUND",
@@ -106,14 +106,14 @@ Required: `id=[integer]`
 ## Update publication status of post
 
 ### URL
-`/admin/post/:id/status`
-Required: `id=[integer]`
++ `/admin/post/:id/status`  
++ Required: `id=[integer]`
 
 ### Method
 `GET`
 
 ### Requst
-* **Content:**
++ **Content:**
 ```
 {
   "status": "public" 
@@ -121,8 +121,8 @@ Required: `id=[integer]`
 ```
 
 ### Success Response
-* **Code:** `200`
-* **Content:** 
++ **Code:** `200`
++ **Content:** 
 ```
 {
   "id": 1
@@ -130,8 +130,8 @@ Required: `id=[integer]`
 ```
 
 ### Error Response
-* **Code:** `404 NOT FOUND`
-* **Content:** 
++ **Code:** `404 NOT FOUND`
++ **Content:** 
 ```
 {
   "message": "NOT FOUND",
@@ -144,22 +144,22 @@ Required: `id=[integer]`
 ## Delete a post
 
 ### URL
-`/admin/post/:id`
-Required: `id=[integer]`
++ `/admin/post/:id`
++ Required: `id=[integer]`
 
 ### Method
 `DELETE`
   
 ### Success Response
-* **Code:** `200`
-* **Content:** 
++ **Code:** `200`
++ **Content:** 
 ```
 {}
 ```
 
 ### Error Response
-* **Code:** `404 NOT FOUND`
-* **Content:** 
++ **Code:** `404 NOT FOUND`
++ **Content:** 
 ```
 {
   "message": "NOT FOUND",
@@ -172,15 +172,16 @@ Required: `id=[integer]`
 ## Show posts
 
 ### URL
-`/posts`
-Required: `id=[integer]`
++ `/posts`
++ Required: `id=[integer]`
++ Parameter: `?page=[integer]`
 
 ### Method
 `GET`
   
 ### Success Response
-* **Code:** `200`
-* **Content:** 
++ **Code:** `200`
++ **Content:** 
 ```
 [
   {
@@ -245,8 +246,8 @@ Required: `id=[integer]`
 ```
 
 ### Error Response
-* **Code:** `404 NOT FOUND`
-* **Content:** 
++ **Code:** `404 NOT FOUND`
++ **Content:** 
 ```
   {
     "message": "NOT FOUND",
@@ -259,14 +260,14 @@ Required: `id=[integer]`
 ## Show a single post
 
 ### URL
-`/post/:id`
++ `/post/:id`
 
 ### Method
 `GET`
   
 ### Success Response
-* **Code:** `200`
-* **Content:** 
++ **Code:** `200`
++ **Content:** 
 ```
 {
   "admin":{
@@ -304,8 +305,8 @@ Required: `id=[integer]`
 ```
 
 ### Error Response
-* **Code:** `404 NOT FOUND`
-* **Content:** 
++ **Code:** `404 NOT FOUND`
++ **Content:** 
 ```
 {
   "message": "NOT FOUND",
@@ -317,14 +318,14 @@ Required: `id=[integer]`
 ## Create a category
 
 ### URL
-`/admin/category/create`
-Required: `id=[integer]`
++ `/admin/category/create`
++ Required: `id=[integer]`
 
 ### Method
 `GET`
 
 ### Request
-* **Content:**
++ **Content:**
 ```
 {
   "name": "new-categorys"
@@ -332,8 +333,8 @@ Required: `id=[integer]`
 ```
 
 ### Success Response
-* **Code:** `200`
-* **Content:** 
++ **Code:** `200`
++ **Content:** 
 ```
 {
   "id": 1
@@ -341,8 +342,8 @@ Required: `id=[integer]`
 ```
 
 ### Error Response
-* **Code:** `404 NOT FOUND`
-* **Content:** 
++ **Code:** `404 NOT FOUND`
++ **Content:** 
 ```
 {
   "message": "NOT FOUND",
@@ -362,7 +363,7 @@ Required: `id=[integer]`
 `GET`
   
 ### Request
-* **Content:**
++ **Content:**
 ```
 {
   "name": "new-categorys"
@@ -370,8 +371,8 @@ Required: `id=[integer]`
 ```
 
 ### Success Response
-* **Code:** `200`
-* **Content:** 
++ **Code:** `200`
++ **Content:** 
 ```
 {
   "id": 1
@@ -379,8 +380,8 @@ Required: `id=[integer]`
 ```
 
 ### Error Response
-* **Code:** `404 NOT FOUND`
-* **Content:** 
++ **Code:** `404 NOT FOUND`
++ **Content:** 
 ```
 {
   "message": "NOT FOUND",
@@ -393,22 +394,22 @@ Required: `id=[integer]`
 ## Delete a category
 
 ### URL
-`/admin/category/:id`
-Required: `id=[integer]`
++ `/admin/category/:id`
++ Required: `id=[integer]`
 
 ### Method
 `DELETE`
   
 ### Success Response
-* **Code:** `200`
-* **Content:** 
++ **Code:** `200`
++ **Content:** 
 ```
 {}
 ```
 
 ### Error Response
-* **Code:** `404 NOT FOUND`
-* **Content:** 
++ **Code:** `404 NOT FOUND`
++ **Content:** 
 ```
 {
   "message": "NOT FOUND",
@@ -421,14 +422,14 @@ Required: `id=[integer]`
 ## Show categories
 
 ### URL
-`/categories`
++ `/categories`
 
 ### Method
 `GET`
   
 ### Success Response
-* **Code:** `200`
-* **Content:** 
++ **Code:** `200`
++ **Content:** 
 ```
 [
   {
@@ -449,8 +450,8 @@ Required: `id=[integer]`
 ```
 
 ### Error Response
-* **Code:** `404 NOT FOUND`
-* **Content:** 
++ **Code:** `404 NOT FOUND`
++ **Content:** 
 ```
   {
     "message": "NOT FOUND",
@@ -463,14 +464,14 @@ Required: `id=[integer]`
 ## Edit a tag
 
 ### URL
-`/admin/tag/:id/edit`
-Required: `id=[integer]`
++ `/admin/tag/:id/edit`
++ Required: `id=[integer]`
 
 ### Method
 `GET`
   
 ### Request
-* **Content:**
++ **Content:**
 ```
 {
   "name": "new-tag"
@@ -478,8 +479,8 @@ Required: `id=[integer]`
 ```
 
 ### Success Response
-* **Code:** `200`
-* **Content:** 
++ **Code:** `200`
++ **Content:** 
 ```
 {
   "id": 1
@@ -487,8 +488,8 @@ Required: `id=[integer]`
 ```
 
 ### Error Response
-* **Code:** `404 NOT FOUND`
-* **Content:** 
++ **Code:** `404 NOT FOUND`
++ **Content:** 
 ```
 {
   "message": "NOT FOUND",
@@ -501,22 +502,22 @@ Required: `id=[integer]`
 ## Delete a tag
 
 ### URL
-`/admin/category/:id`
-Required: `id=[integer]`
++ `/admin/category/:id`
++ Required: `id=[integer]`
 
 ### Method
 `DELETE`
   
 ### Success Response
-* **Code:** `200`
-* **Content:** 
++ **Code:** `200`
++ **Content:** 
 ```
 {}
 ```
 
 ### Error Response
-* **Code:** `404 NOT FOUND`
-* **Content:** 
++ **Code:** `404 NOT FOUND`
++ **Content:** 
 ```
 {
   "message": "NOT FOUND",
@@ -529,14 +530,14 @@ Required: `id=[integer]`
 ## Show tag
 
 ### URL
-`/tags`
++ `/tags`
 
 ### Method
 `GET`
   
 ### Success Response
-* **Code:** `200`
-* **Content:** 
++ **Code:** `200`
++ **Content:** 
 ```
 [
   {
@@ -557,8 +558,8 @@ Required: `id=[integer]`
 ```
 
 ### Error Response
-* **Code:** `404 NOT FOUND`
-* **Content:** 
++ **Code:** `404 NOT FOUND`
++ **Content:** 
 ```
   {
     "message": "NOT FOUND",
