@@ -261,7 +261,7 @@
 
 ****
 
-## Show a single post
+## Show a post
 
 ### URL
 + `/post/:id`
