@@ -8,7 +8,7 @@
 + Required: `id=[integer]`
 
 ### Method
-`GET`
++ `GET`
 
 ### Request
 + **Content:**
@@ -59,7 +59,7 @@
 + Required: `id=[integer]`
 
 ### Method
-`GET`
++ `GET`
   
 ### Request
 + **Content:**
@@ -177,7 +177,7 @@
 + Parameter: `?page=[integer]`
 
 ### Method
-`GET`
++ `GET`
   
 ### Success Response
 + **Code:** `200`
@@ -267,7 +267,7 @@
 + `/post/:id`
 
 ### Method
-`GET`
++ `GET`
   
 ### Success Response
 + **Code:** `200`
@@ -328,7 +328,7 @@
 + Required: `id=[integer]`
 
 ### Method
-`GET`
++ `GET`
 
 ### Request
 + **Content:**
@@ -366,7 +366,7 @@
 Required: `id=[integer]`
 
 ### Method
-`GET`
++ `GET`
   
 ### Request
 + **Content:**
@@ -431,7 +431,7 @@ Required: `id=[integer]`
 + `/categories`
 
 ### Method
-`GET`
++ `GET`
   
 ### Success Response
 + **Code:** `200`
@@ -474,7 +474,7 @@ Required: `id=[integer]`
 + Required: `id=[integer]`
 
 ### Method
-`GET`
++ `GET`
   
 ### Request
 + **Content:**
@@ -539,7 +539,7 @@ Required: `id=[integer]`
 + `/tags`
 
 ### Method
-`GET`
++ `GET`
   
 ### Success Response
 + **Code:** `200`
