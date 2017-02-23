@@ -110,7 +110,7 @@
 + Required: `id=[integer]`
 
 ### Method
-`GET`
++ `GET`
 
 ### Requst
 + **Content:**
@@ -148,7 +148,7 @@
 + Required: `id=[integer]`
 
 ### Method
-`DELETE`
++ `DELETE`
   
 ### Success Response
 + **Code:** `200`
@@ -404,7 +404,7 @@ Required: `id=[integer]`
 + Required: `id=[integer]`
 
 ### Method
-`DELETE`
++ `DELETE`
   
 ### Success Response
 + **Code:** `200`
@@ -512,7 +512,7 @@ Required: `id=[integer]`
 + Required: `id=[integer]`
 
 ### Method
-`DELETE`
++ `DELETE`
   
 ### Success Response
 + **Code:** `200`
