@@ -5,13 +5,12 @@
 + [Category](#category)
 + [Tag](#tag)
 
-
-
 # Post
+
 ## Create a post
 
 ### URL
-+ `/admin/post/create` 
++ `/admin/post/create`
 + Required: `id=[integer]`
 
 ### Method
@@ -40,7 +39,7 @@
 
 ### Success Response
 + **Code:** `200`
-+ **Content:** 
++ **Content:**
 ```
 {
   "id": 1
@@ -49,7 +48,7 @@
 
 ### Error Response
 + **Code:** `404 NOT FOUND`
-+ **Content:** 
++ **Content:**
 ```
 {
   "message": "NOT FOUND",
@@ -65,7 +64,7 @@
 
 ### Method
 + `GET`
-  
+
 ### Request
 + **Content:**
 ```
@@ -89,7 +88,7 @@
 
 ### Success Response
 + **Code:** `200`
-+ **Content:** 
++ **Content:**
 ```
 {
   "id": 1
@@ -98,7 +97,7 @@
 
 ### Error Response
 + **Code:** `404 NOT FOUND`
-+ **Content:** 
++ **Content:**
 ```
 {
   "message": "NOT FOUND",
@@ -109,7 +108,7 @@
 ## Update publication status of post
 
 ### URL
-+ `/admin/post/:id/status`  
++ `/admin/post/:id/status`
 + Required: `id=[integer]`
 
 ### Method
@@ -119,13 +118,13 @@
 + **Content:**
 ```
 {
-  "status": "public" 
+  "status": "public"
 }
 ```
 
 ### Success Response
 + **Code:** `200`
-+ **Content:** 
++ **Content:**
 ```
 {
   "id": 1
@@ -134,7 +133,7 @@
 
 ### Error Response
 + **Code:** `404 NOT FOUND`
-+ **Content:** 
++ **Content:**
 ```
 {
   "message": "NOT FOUND",
@@ -150,17 +149,17 @@
 
 ### Method
 + `DELETE`
-  
+
 ### Success Response
 + **Code:** `200`
-+ **Content:** 
++ **Content:**
 ```
 {}
 ```
 
 ### Error Response
 + **Code:** `404 NOT FOUND`
-+ **Content:** 
++ **Content:**
 ```
 {
   "message": "NOT FOUND",
@@ -177,10 +176,10 @@
 
 ### Method
 + `GET`
-  
+
 ### Success Response
 + **Code:** `200`
-+ **Content:** 
++ **Content:**
 ```
 [
   {
@@ -250,7 +249,7 @@
 
 ### Error Response
 + **Code:** `404 NOT FOUND`
-+ **Content:** 
++ **Content:**
 ```
   {
     "message": "NOT FOUND",
@@ -265,10 +264,10 @@
 
 ### Method
 + `GET`
-  
+
 ### Success Response
 + **Code:** `200`
-+ **Content:** 
++ **Content:**
 ```
 {
   "id": 1,
@@ -309,7 +308,7 @@
 
 ### Error Response
 + **Code:** `404 NOT FOUND`
-+ **Content:** 
++ **Content:**
 ```
 {
   "message": "NOT FOUND",
@@ -339,7 +338,7 @@
 
 ### Success Response
 + **Code:** `200`
-+ **Content:** 
++ **Content:**
 ```
 {
   "id": 1
@@ -348,7 +347,7 @@
 
 ### Error Response
 + **Code:** `404 NOT FOUND`
-+ **Content:** 
++ **Content:**
 ```
 {
   "message": "NOT FOUND",
@@ -364,7 +363,7 @@ Required: `id=[integer]`
 
 ### Method
 + `GET`
-  
+
 ### Request
 + **Content:**
 ```
@@ -375,7 +374,7 @@ Required: `id=[integer]`
 
 ### Success Response
 + **Code:** `200`
-+ **Content:** 
++ **Content:**
 ```
 {
   "id": 1
@@ -384,7 +383,7 @@ Required: `id=[integer]`
 
 ### Error Response
 + **Code:** `404 NOT FOUND`
-+ **Content:** 
++ **Content:**
 ```
 {
   "message": "NOT FOUND",
@@ -400,17 +399,17 @@ Required: `id=[integer]`
 
 ### Method
 + `DELETE`
-  
+
 ### Success Response
 + **Code:** `200`
-+ **Content:** 
++ **Content:**
 ```
 {}
 ```
 
 ### Error Response
 + **Code:** `404 NOT FOUND`
-+ **Content:** 
++ **Content:**
 ```
 {
   "message": "NOT FOUND",
@@ -425,10 +424,10 @@ Required: `id=[integer]`
 
 ### Method
 + `GET`
-  
+
 ### Success Response
 + **Code:** `200`
-+ **Content:** 
++ **Content:**
 ```
 [
   {
@@ -450,7 +449,7 @@ Required: `id=[integer]`
 
 ### Error Response
 + **Code:** `404 NOT FOUND`
-+ **Content:** 
++ **Content:**
 ```
   {
     "message": "NOT FOUND",
@@ -469,7 +468,7 @@ Required: `id=[integer]`
 
 ### Method
 + `GET`
-  
+
 ### Request
 + **Content:**
 ```
@@ -480,7 +479,7 @@ Required: `id=[integer]`
 
 ### Success Response
 + **Code:** `200`
-+ **Content:** 
++ **Content:**
 ```
 {
   "id": 1
@@ -489,7 +488,7 @@ Required: `id=[integer]`
 
 ### Error Response
 + **Code:** `404 NOT FOUND`
-+ **Content:** 
++ **Content:**
 ```
 {
   "message": "NOT FOUND",
@@ -505,17 +504,17 @@ Required: `id=[integer]`
 
 ### Method
 + `DELETE`
-  
+
 ### Success Response
 + **Code:** `200`
-+ **Content:** 
++ **Content:**
 ```
 {}
 ```
 
 ### Error Response
 + **Code:** `404 NOT FOUND`
-+ **Content:** 
++ **Content:**
 ```
 {
   "message": "NOT FOUND",
@@ -530,10 +529,10 @@ Required: `id=[integer]`
 
 ### Method
 + `GET`
-  
+
 ### Success Response
 + **Code:** `200`
-+ **Content:** 
++ **Content:**
 ```
 [
   {
@@ -555,7 +554,7 @@ Required: `id=[integer]`
 
 ### Error Response
 + **Code:** `404 NOT FOUND`
-+ **Content:** 
++ **Content:**
 ```
   {
     "message": "NOT FOUND",
