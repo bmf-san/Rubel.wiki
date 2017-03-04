@@ -57,8 +57,6 @@
 }
 ```
 
-****
-
 ## Edit a post
 
 ### URL
@@ -108,8 +106,6 @@
 }
 ```
 
-****
-
 ## Update publication status of post
 
 ### URL
@@ -146,8 +142,6 @@
 }
 ```
 
-****
-
 ## Delete a post
 
 ### URL
@@ -173,8 +167,6 @@
   "errors": []
 }
 ```
-
-****
 
 ## Show posts
 
@@ -266,8 +258,6 @@
   }
 ```
 
-****
-
 ## Show a post
 
 ### URL
@@ -327,6 +317,8 @@
 }
 ```
 
+****
+
 # Category
 ## Create a category
 
@@ -364,8 +356,6 @@
 }
 ```
 
-****
-
 ## Edit a category
 
 ### URL
@@ -402,8 +392,6 @@ Required: `id=[integer]`
 }
 ```
 
-****
-
 ## Delete a category
 
 ### URL
@@ -429,8 +417,6 @@ Required: `id=[integer]`
   "errors": []
 }
 ```
-
-****
 
 ## Show categories
 
@@ -511,8 +497,6 @@ Required: `id=[integer]`
 }
 ```
 
-****
-
 ## Delete a tag
 
 ### URL
@@ -538,8 +522,6 @@ Required: `id=[integer]`
   "errors": []
 }
 ```
-
-****
 
 ## Show tag
 
