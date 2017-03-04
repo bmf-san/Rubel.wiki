@@ -1,7 +1,10 @@
 **Under Development**
 
 # Table Of Contents
-+ [post](#Post)
++ [Post](#post)
++ [Category](#category)
++ [Tag](#tag)
+
 
 
 # Post
@@ -471,6 +474,7 @@ Required: `id=[integer]`
 
 ****
 
+# Tag
 ## Edit a tag
 
 ### URL
