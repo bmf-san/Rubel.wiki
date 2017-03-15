@@ -407,7 +407,7 @@ Required: `id=[integer]`
 ## Delete a category
 
 ### URL
-+ `/admin/category/:id`
++ `/admin/category/:id/delete`
 + Required: `id=[integer]`
 
 ### Method
