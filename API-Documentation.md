@@ -157,7 +157,7 @@
 ## Delete a post
 
 ### URL
-+ `/admin/post/:id`
++ `/admin/post/:id/delete`
 + Required: `id=[integer]`
 
 ### Method
