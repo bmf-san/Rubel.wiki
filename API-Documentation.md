@@ -512,7 +512,7 @@ Required: `id=[integer]`
 ## Delete a tag
 
 ### URL
-+ `/admin/category/:id`
++ `/admint/tag/:id`
 + Required: `id=[integer]`
 
 ### Method
