@@ -121,7 +121,7 @@
 ## Update publication status of post
 
 ### URL
-+ `/admin/post/:id/status`
++ `/admin/post/:id/update`
 + Required: `id=[integer]`
 
 ### Method
