@@ -38,8 +38,8 @@
   "title": "here is a title",
   "content": "here is contents",
   "thumb_img_path": "/path/to/thumb_img_path",
-  "status": "public",
-  "tag": [
+  "publication_status": "public",
+  "tags": [
     {
       "name": "new-or-old-tag-name"
     },
@@ -87,8 +87,8 @@
   "title": "here is a title",
   "content": "here is contents",
   "thumb_img_path": "/path/to/thumb_img_path",
-  "status": "public",
-  "tag": [
+  "publication_status": "public",
+  "tags": [
     {
       "name": "new-or-old-tag-name"
     },
@@ -131,7 +131,7 @@
 + **Content:**
 ```
 {
-  "status": "public"
+  "publication_status": "public"
 }
 ```
 
