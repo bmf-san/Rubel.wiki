@@ -195,8 +195,6 @@
 + **Content:**
 ```
 [
-  "total": 10,
-  "perPage": 10,
   {
     "id": 1,
     "admin":{
