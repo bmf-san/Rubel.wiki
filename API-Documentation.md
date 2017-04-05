@@ -82,6 +82,7 @@
 + **Content:**
 ```
 {
+  "id": 1,
   "admin_id": 1,
   "category_id": 1,
   "title": "here is a title",
@@ -381,7 +382,8 @@ Required: `id=[integer]`
 + **Content:**
 ```
 {
-  "name": "new-categorys"
+  "id",
+  "name": "new-categories"
 }
 ```
 
@@ -486,6 +488,7 @@ Required: `id=[integer]`
 + **Content:**
 ```
 {
+  "id": 1,
   "name": "new-tag"
 }
 ```
