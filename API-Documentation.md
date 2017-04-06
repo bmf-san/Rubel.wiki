@@ -194,70 +194,59 @@
 + **Code:** `200`
 + **Content:**
 ```
-[
-  {
+{
+  "total": 1,
+  "per_page": 10,
+  "current_page": 1,
+  "last_page": 1,
+  "next_page_url": null,
+  "prev_page_url": null,
+  "from": 1,
+  "to": 1,
+  "data": [{
     "id": 1,
-    "admin":{
-      "id": 1,
-      "name": "bmf",
-      "email": "bmf.infomation@gmail.com",
-      "created_at": "2017-02-19 02:41:30",
-      "updated_at": "2017-02-19 02:41:30"
-    },
-    "category":{
-      "id": 1,
-      "name": "category-1",
-      "created_at": "2017-02-19 02:41:30",
-      "updated_at": null,
-      "deleted_at": null
-    },
+    "admin_id": 1,
+    "category_id": 1,
     "title": "Title-1",
     "content": "This is 1 content.",
-    "thumb_img_path": "http://sns-gazo.co/twitterheader/images/new/twitter-new-header_01994.jpg",
-    "status": "draft",
-    "tags":[
-      {
-        "id": 1,
-        "name": "tag-1",
-        "created_at": "2017-02-19 02:41:30",
-        "updated_at": null,
-        "deleted_at": null
-      }
-    ],
-    "publication_date": "2017-02-19 02:41:30"
-  },
-  {
-    "id": 1,
-    "admin":{
+    "thumb_img_path": "path/to/img",
+    "views": 0,
+    "publication_status": "draft",
+    "publication_date": null,
+    "created_at": "2017-04-06 03:05:09",
+    "updated_at": null,
+    "deleted_at": null,
+    "admin": {
       "id": 1,
-      "name": "bmf",
-      "email": "bmf.infomation@gmail.com",
-      "created_at": "2017-02-19 02:41:30",
-      "updated_at": "2017-02-19 02:41:30"
+      "name": "admin",
+      "email": "email-address",
+      "created_at": "2017-04-06 03:05:09",
+      "updated_at": "2017-04-06 03:05:09"
     },
-    "category":{
-      "id": 2,
-      "name": "category-2",
-      "created_at": "2017-02-19 02:41:30",
+    "category": {
+      "id": 1,
+      "name": "Uncategorized",
+      "created_at": "2017-04-06 03:05:09",
       "updated_at": null,
       "deleted_at": null
     },
-    "title": "Title-2",
-    "content": "This is 2 content.",
-    "thumb_img_path": "http://sns-gazo.co/twitterheader/images/new/twitter-new-header_01994.jpg",
-    "status": "draft",
-    "tags":[
-      {
-        "id": 2,
-        "name": "tag-2",
-        "created_at": "2017-02-19 02:41:30",
-        "updated_at": null,
-        "deleted_at": null
-      }
-    ],
-    "publication_date": "2017-02-19 02:41:30"
-  }
-]
+    "comments": [{
+      "id": 1,
+      "post_id": 1,
+      "comment": "This is 1 comment.",
+      "created_at": "2017-04-06 03:05:09",
+      "updated_at": null,
+      "deleted_at": null
+    }],
+    "tags": [{
+      "id": 1,
+      "name": "tag-1",
+      "created_at": "2017-04-06 03:05:09",
+      "updated_at": null,
+      "deleted_at": null
+    }]
+  }]
+}
 ```
 
 ### Error Response
@@ -284,38 +273,46 @@
 ```
 {
   "id": 1,
-  "admin":{
+  "admin_id": 1,
+  "category_id": 1,
+  "title": "Title-1",
+  "content": "This is 1 content.",
+  "thumb_img_path": "path/to/img",
+  "views": 0,
+  "publication_status": "draft",
+  "publication_date": null,
+  "created_at": "2017-04-06 03:05:09",
+  "updated_at": null,
+  "deleted_at": null,
+  "admin": {
     "id": 1,
-    "name": "bmf"
+    "name": "admin",
+    "email": "email-address",
+    "created_at": "2017-04-06 03:05:09",
+    "updated_at": "2017-04-06 03:05:09"
   },
-  "category":{
+  "category": {
     "id": 1,
-    "name": "category-1",
-    "created_at": "2017-02-19 01:10:10",
+    "name": "Uncategorized",
+    "created_at": "2017-04-06 03:05:09",
     "updated_at": null,
     "deleted_at": null
   },
-  "title": "Title-1",
-  "content": "This is 1 content.",
-  "thumb_img_path": "http://sns-gazo.co/twitterheader/images/new/twitter-new-header_01994.jpg",
-  "status": "draft",
-  "tags":[
-    {
-      "id": 1,
-      "name": "tag-1",
-      "created_at": "2017-02-19 02:41:30",
-      "updated_at": null,
-      "deleted_at": null
-    },
-    {
-      "id": 2,
-      "name": "tag-2",
-      "created_at": "2017-02-19 02:41:30",
-      "updated_at": null,
-      "deleted_at": null
-    }
-  ],
-  "publication_date": "2017-02-19 02:41:30"
+  "comments": [{
+    "id": 1,
+    "post_id": 1,
+    "comment": "This is 1 comment.",
+    "created_at": "2017-04-06 03:05:09",
+    "updated_at": null,
+    "deleted_at": null
+  }],
+  "tags": [{
+    "id": 1,
+    "name": "tag-1",
+    "created_at": "2017-04-06 03:05:09",
+    "updated_at": null,
+    "deleted_at": null
+  }]
 }
 ```
 
