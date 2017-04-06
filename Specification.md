@@ -1,4 +1,4 @@
-**I'm going to translate these sentences into English　when I release the first version.**
+**I'm going to translate these sentences into English when I release the first version.**
 
 # アドミン
 + ログイン
