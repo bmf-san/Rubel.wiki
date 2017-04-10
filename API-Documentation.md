@@ -33,7 +33,7 @@
 + **Content:**
 ```
 {
-  "author_id": 1,
+  "admin_id": 1,
   "category_id": 1,
   "title": "here is a title",
   "content": "here is contents",
@@ -82,7 +82,7 @@
 + **Content:**
 ```
 {
-  "author_id": 1,
+  "admin_id": 1,
   "category_id": 1,
   "title": "here is a title",
   "content": "here is contents",
