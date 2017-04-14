@@ -1,37 +1,33 @@
-**Under Development**
-
-# API Documentation
-
-## Public API
+# Public API
 
 Root Endpoint: `DOMAIN/api/v1`
 
-### Post
+## Post
 
 |Method|Endpoint|Description|
 |:--|:--|:--|
 | GET  | /posts  | A Listing of the posts. |
 | GET  | /post/{id}  | The specified post. |
 
-### Category
+## Category
 
 |Method|Endpoint|Description|
 |:--|:--|:--|
 | GET  | /categories  | A Listing of the categories. |
 | GET  | /category/{id}  | The specified category. |
 
-### Tag
+## Tag
 
 |Method|Endpoint|Description|
 |:--|:--|:--|
 | GET | /tags | A Listing of the tags. |
 | GET | /tag/{id} | The specified tag. |
 
-## Private API
+# Private API
 
 Root Endpoint: `DOMAIN/api/v1/admin`
 
-### Post
+## Post
 
 |Method|Endpoint|Description|
 |:--|:--|:--|
@@ -39,7 +35,7 @@ Root Endpoint: `DOMAIN/api/v1/admin`
 | PATCH | /post/{id} | Update the specified post in storage. |
 | DELETE | /post/{id} | Remove the specified post in storage. |
 
-### Category
+## Category
 
 |Method|Endpoint|Description|
 |:--|:--|:--|
@@ -47,7 +43,7 @@ Root Endpoint: `DOMAIN/api/v1/admin`
 | PATCH | /category/{id} | Update the specified category in storage. |
 | DELETE | /category/{id} | Remove the specified cateogory in storage. |
 
-### Tag
+## Tag
 
 |Method|Endpoint|Description|
 |:--|:--|:--|
