@@ -12,7 +12,7 @@ This contents is still under construction...
 
 ## Public API
 
-### Root Endpoint: `DOMAIN/api/v1`
+Root Endpoint: `DOMAIN/api/v1`
 
 #### Post
 
@@ -37,7 +37,7 @@ This contents is still under construction...
 
 ## Private API
 
-### Root Endpoint: `DOMAIN/api/v1/admin`
+Root Endpoint: `DOMAIN/api/v1/admin`
 
 #### Post
 
