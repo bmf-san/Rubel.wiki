@@ -4,10 +4,6 @@ Root Endpoint: `DOMAIN/api/v1`
 
 ## Post
 
-Optional
-photo_id=[alphanumeric]
-example: photo_id=2345kj3
-
 |Method|Endpoint|Required URL Params|Optional URL Params|Description|
 |:--|:--|:--|:--|:--|
 | GET  | /posts | none | ?page=[integer] | A Listing of the posts. |
