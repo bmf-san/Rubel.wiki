@@ -8,11 +8,6 @@ Root Endpoint: `DOMAIN/api/v1`
 
 ### Post
 
-#### Table Example
-Column 1 | Column 2 | Column 3
---- | --- | ---
-```public class HelloWorld {public static void main(String[] args) { System.out.println("Hello, World");}}``` | random text | 1234563
-
 |Method|Endpoint|Description|
 |:--|:--|:--|
 | GET  | /posts  | A Listing of the posts. |
