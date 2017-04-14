@@ -4,7 +4,7 @@
 
 ## Response template
 
-This　contents is still under construction...
+This contents is still under construction...
 
 ### Success
 
