@@ -57,7 +57,7 @@ Root Endpoint: `DOMAIN/api/v1/admin`
 | PATCH | /tags/:id | id=[integer] | none | Update the specified tag in storage. |
 | DELETE | /tags/:id | id=[integer] | none | Remove the specified tag in storage. |
 
-## Tag
+## Config
 
 |Method|Endpoint|Required URL Params|Optional URL Params|Description|
 |:--|:--|:--|:--|:--|
