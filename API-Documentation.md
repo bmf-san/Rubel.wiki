@@ -1,6 +1,6 @@
 # Public API
 
-Root Endpoint: `DOMAIN/api/v1`
+Root Endpoint: `API_DOMAIN/v1`
 
 ## Post
 
