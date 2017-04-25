@@ -61,4 +61,4 @@ Root Endpoint: `DOMAIN/api/v1/admin`
 
 |Method|Endpoint|Required URL Params|Optional URL Params|Description|
 |:--|:--|:--|:--|:--|
-| PATCH | /configs | name=[string] | none | Update the specified configs in storage. |
+| PATCH | /configs | none | none | Update the specified configs in storage. |
