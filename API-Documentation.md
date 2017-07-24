@@ -33,6 +33,12 @@ Root Endpoint: `API_DOMAIN/v1`
 
 Root Endpoint: `DOMAIN/api/v1/admin`
 
+## Authentication
+
+|Method|Endpoint|Required URL Params|Optional URL Params|Description|
+|:--|:--|:--|:--|:--|
+| POST | /authenticate | none | none | Store a newly post in storage. |
+
 ## Post
 
 |Method|Endpoint|Required URL Params|Optional URL Params|Description|
