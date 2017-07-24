@@ -33,11 +33,13 @@ Root Endpoint: `API_DOMAIN/v1`
 
 Root Endpoint: `DOMAIN/api/v1/admin`
 
+You need to set a JSON Web Token to Authorization header to call Private API. 
+
 ## Authentication
 
 |Method|Endpoint|Required URL Params|Optional URL Params|Description|
 |:--|:--|:--|:--|:--|
-| POST | /authenticate | none | none | Store a newly post in storage. |
+| POST | /authenticate | none | none | Get a JSON Web Token by credentials. |
 
 ## Post
 
